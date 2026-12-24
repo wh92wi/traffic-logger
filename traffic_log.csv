@@ -39354,3 +39354,4 @@ timestamp_utc,timestamp_local,street_name,position_id,annotation,here_name,segme
 2026-12-24T04:10:50.308263+00:00,2026-12-24T05:10:50.308263+01:00,Hammer Landstraße,1,Diagonalstraße Höhe Hausnummer 32,Hammer Landstraße,447.0,53.55097,10.05885,53.55491,10.05749,10.0,9.7,9.7,0.3,,0.7
 2026-12-24T04:20:42.457385+00:00,2026-12-24T05:20:42.457385+01:00,Hammer Landstraße,1,Diagonalstraße Höhe Hausnummer 32,Hammer Landstraße,447.0,53.55097,10.05885,53.55491,10.05749,10.0,9.7,9.7,0.2,,0.82
 2026-12-24T04:31:02.493244+00:00,2026-12-24T05:31:02.493244+01:00,Hammer Landstraße,1,Diagonalstraße Höhe Hausnummer 32,Hammer Landstraße,447.0,53.55097,10.05885,53.55491,10.05749,10.0,6.7,6.7,2.3,,0.86
+2026-12-24T04:40:44.159339+00:00,2026-12-24T05:40:44.159339+01:00,Hammer Landstraße,1,Diagonalstraße Höhe Hausnummer 32,Hammer Landstraße,447.0,53.55097,10.05885,53.55491,10.05749,10.0,6.4,6.4,2.5,,0.91
